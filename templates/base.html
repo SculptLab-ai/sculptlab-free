@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SculptLab – Free Planner</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="/static/style.css" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+    <div class="nav-left">
+        <span class="logo">SculptLab</span>
+    </div>
+    <nav class="nav-right">
+    <a href="/">Home</a>
+    <a href="/planner">Free Planner</a>
+    <a href="/pro">Pro Planner (Preview)</a>
+    <a href="/library">Library</a>
+    <a href="/faq">FAQ</a>
+    <a href="/pricing">Pricing</a>
+</nav>
+
+</header>
+
+<main class="page-container">
+    {% block content %}{% endblock %}
+</main>
+
+<footer class="footer">
+    <p><strong>Disclaimer:</strong> SculptLab is for educational &amp; research purposes only. 
+        Nothing here is medical advice, a recommendation, or instructions to use any drug or compound.
+        Always consult a qualified healthcare professional and follow the law.</p>
+</footer>
+</body>
+</html>

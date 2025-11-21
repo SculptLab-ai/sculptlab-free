@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <h1>Free AI Cycle / Stack Research Planner</h1>
+    <p class="muted">
+        Answer a few questions and SculptLab will generate a theoretical, harm-reduction focused template.
+        No dosages, no instructions – research only.
+    </p>
+
+    <form action="/generate" method="post" class="form-grid">
+        <label>
+            Goal
+            <select name="goal" required>
+                <option value="Bulk">Bulk (size focused)</option>
+                <option value="Cut">Cut (fat loss focused)</option>
+                <option value="Recomp">Recomp (rebuild and lean out)</option>
+                <option value="Strength">Strength / performance</option>
+                <option value="Health / Longevity">Health / Longevity</option>
+            </select>
+        </label>
+
+        <label>
+            Experience level
+            <select name="experience" required>
+                <option value="New">New / first timer</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+        </label>
+
+        <label>
+            Risk comfort (still safety-first)
+            <select name="risk_level" required>
+                <option value="Low">Low – as conservative as possible</option>
+                <option value="Moderate">Moderate – balanced</option>
+                <option value="High">High – still with strong harm reduction</option>
+            </select>
+        </label>
+
+        <label>
+            Budget
+            <select name="budget" required>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+        </label>
+
+        <fieldset class="checkbox-group">
+            <legend>Preferred focus areas (optional)</legend>
+            <label><input type="checkbox" name="focus_orals" value="1"> Orals</label>
+            <label><input type="checkbox" name="focus_injectables" value="1"> Injectables</label>
+            <label><input type="checkbox" name="focus_peptides" value="1"> Peptides / GH-style</label>
+            <label><input type="checkbox" name="focus_health" value="1"> Health / support-only</label>
+        </fieldset>
+
+        <label class="full-width">
+            Notes – compounds, ideas, or TikTok cycles you've seen (optional)
+            <textarea name="notes" rows="5" placeholder="Example: I keep seeing Test + Anavar + GH peptides, curious how they'd fit a bulk vs cut..."></textarea>
+        </label>
+
+        <button type="submit" class="btn-primary full-width">Generate Research Plan</button>
+    </form>
+</section>
+{% endblock %}

@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <h1>SculptLab Pro – Planner Preview</h1>
+    <p class="muted">
+        SculptLab Pro unlocks more specific goals, personalization sliders, and advanced categories like
+        height / growth optimization and cognitive performance – all still framed as theoretical, educational-only research tools.
+    </p>
+
+    <div class="pro-grid">
+        <div>
+            <h2>Extra Goal Categories (Pro Only)</h2>
+            <ul class="muted">
+                <li><strong>Aesthetic / Model Prep</strong> – stage / photoshoot style recomposition.</li>
+                <li><strong>Height / Growth Optimization</strong> – theoretical GH / peptide & lifestyle planning with strong safety framing.</li>
+                <li><strong>Cognition / Productivity</strong> – focus on theoretical nootropic and recovery structures.</li>
+                <li><strong>Libido / Performance</strong> – research-only structures around drive, confidence, and function.</li>
+            </ul>
+        </div>
+
+        <div>
+            <h2>Personalization Controls (Pro Only)</h2>
+            <ul class="muted">
+                <li>Aggressiveness slider (Conservative → Moderate → Aggressive, still harm-reduction based).</li>
+                <li>Side-effect sensitivity (Very worried → Medium → Less worried).</li>
+                <li>Injection comfort (No injections / Some injections / No preference).</li>
+                <li>Compound preferences & blacklists (e.g. “no 19-nors”, “prefer peptides”, “no stimulants”).</li>
+            </ul>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <h2>What the Pro Planner Form Will Look Like</h2>
+    <p class="muted">
+        This is a preview of the extra options Pro users will see. Fields are locked in the free version.
+    </p>
+
+    <form class="form-grid pro-preview-form">
+        <label class="locked-field">
+            Goal (Pro-only examples)
+            <select disabled>
+                <option>Aesthetic / Model Prep (Pro)</option>
+                <option>Height / Growth Optimization (Pro)</option>
+                <option>Cognition / Productivity (Pro)</option>
+                <option>Libido / Performance (Pro)</option>
+            </select>
+            <span class="lock-tag">Pro only</span>
+        </label>
+
+        <label class="locked-field">
+            Aggressiveness
+            <select disabled>
+                <option>Conservative</option>
+                <option>Moderate</option>
+                <option>Aggressive</option>
+            </select>
+            <span class="lock-tag">Pro only</span>
+        </label>
+
+        <label class="locked-field">
+            Side-effect sensitivity
+            <select disabled>
+                <option>Very worried</option>
+                <option>Medium</option>
+                <option>Less worried</option>
+            </select>
+            <span class="lock-tag">Pro only</span>
+        </label>
+
+        <label class="locked-field">
+            Injection comfort
+            <select disabled>
+                <option>No injections</option>
+                <option>Some injections ok</option>
+                <option>No preference</option>
+            </select>
+            <span class="lock-tag">Pro only</span>
+        </label>
+
+        <label class="full-width locked-field">
+            Compounds to avoid / prefer
+            <textarea rows="3" disabled placeholder="Examples: avoid 19-nors, no stimulants, prefer GH-axis peptides, etc."></textarea>
+            <span class="lock-tag">Pro only</span>
+        </label>
+
+        <label class="full-width locked-field">
+            Height / growth notes (for the Height-Max goal)
+            <textarea rows="3" disabled placeholder="Age range, growth plate worries, training volume, past injuries, etc."></textarea>
+            <span class="lock-tag">Pro only</span>
+        </label>
+
+        <button type="button" class="btn-primary full-width" disabled>
+            Pro Planner – Coming Soon
+        </button>
+    </form>
+
+    <p class="muted" style="margin-top: 10px;">
+        In the Pro version, this planner will generate more customized stacks, height-maxxing research frameworks,
+        and tailored TL;DR tables built around your exact preferences and constraints – still with strong harm reduction.
+    </p>
+</section>
+{% endblock %}
